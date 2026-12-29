@@ -1,0 +1,30 @@
+{
+  "name": "saudi-iban",
+  "version": "0.1.0",
+  "description": "Validate, format and identify Saudi IBANs (bank code lookup). Zero dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "saudi",
+    "iban",
+    "bank",
+    "sama",
+    "validation",
+    "arabic"
+  ],
+  "license": "MIT",
+  "author": "Ahmed Saif Al Din",
+  "engines": {
+    "node": ">=18"
+  }
+}
